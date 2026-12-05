@@ -66,7 +66,9 @@ pnpm build
 
 ## Deploy to GitHub Pages
 
-The app is a static Vite build and can be deployed from GitHub Actions. The included workflow runs `pnpm install --frozen-lockfile`, `pnpm build:static`, and publishes `dist/public` with the official GitHub Pages actions. If you later enable the Express/database path, deploy that service to a container host and keep GitHub Pages as the frontend host.
+The app is a static Vite build and can be deployed from GitHub Actions. The included workflow runs `pnpm install --frozen-lockfile`, `pnpm build:static`, and publishes `dist/public` with the official GitHub Pages actions.
+
+One GitHub account setting is required once: open **Repository → Settings → Pages**, set **Build and deployment / Source** to **GitHub Actions**, then re-run the `Deploy Threadline to GitHub Pages` workflow from the Actions tab. The repository token used for this build can push code but cannot change that account-level Pages setting automatically. If you later enable the Express/database path, deploy that service to a container host and keep GitHub Pages as the frontend host.
 
 ## Design decisions
 
