@@ -172,6 +172,9 @@ const plugins = [vitePluginPublicPlatformConfig(), react(), tailwindcss(), jsxLo
 
 export default defineConfig({
   plugins,
+  // GitHub Pages serves this project under /threadline-career-agent/ rather than /
+  // so relative asset URLs keep the static build portable across the preview and Pages.
+  base: "./",
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
